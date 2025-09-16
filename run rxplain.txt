@@ -1,0 +1,8 @@
+命令1：npm install
+命令2：npm install redux react-redux
+命令3：npm start
+
+本次主要是利用redux来实现计数的增加和加减
+
+使用Redux Toolkit
+命令1：npm install @reduxjs/toolkit
